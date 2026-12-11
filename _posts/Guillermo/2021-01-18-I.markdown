@@ -1,6 +1,15 @@
 ---
 layout:     poema
 title:      "Guillermo I"
-date:       2021-01-18 16:59:43 +0000
+date:       1944-02-18 00:00:00 +0000
 category:   Guillermo
 ---
+## Personales
+- Guillermo Caceres Nieto (niño de 8 años) 
+- Ana Nieto (Madre) 
+- Tan tan (cachorro de la familia, amigo fiel de Guillermo)
+- Teofilo Caceres (Padre)
+- Asunta Guevara (Madastra de Guillermo, esposa de Teofilo Caceres)
+
+Esta parte va a relatar como por causas de la crisis económica en Perú a causa de la segunda guerre mundial, la muchacha Ana no puede cuidar de Guillermo ya que otro hijo a mantener y está embarazada. Por lo que Guillermo será enviado con su padre Teofila, conociendo ahí a su madrastra Asunta y a sus hermanos... 
+
