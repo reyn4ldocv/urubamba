@@ -1,7 +1,7 @@
 ---
 layout: poema
-title:  "Confesión XXIV"
+title:  "Reynaldo I"
 date:   2018-08-06 16:59:43 +0000
-category: Confesiones-2018
+category: Reynaldo
 ---
    
