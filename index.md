@@ -4,7 +4,7 @@
 
 layout: home
 ---
-
+<h1>Érase una vez en Urubamba</h1>
 {% comment %} 1. Collect all unique directory paths from posts {% endcomment %}
 {% assign all_dirs = site.posts | map: "path" %}
 {% assign post_folders = "" | split: "," %}
