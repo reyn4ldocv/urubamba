@@ -5,8 +5,9 @@
 layout: home
 ---
 <h2 class="w3-center w3-padding-16">Érase una vez en Urubamba</h2>
+
 {% comment %} 1. Collect all unique directory paths from posts {% endcomment %}
-{% assign all_dirs = site.posts | map: "path" %}
+{% assign all_dirs = site.posts reversed | map: "path" %}
 {% assign post_folders = "" | split: "," %}
 
 {% for path in all_dirs %}
