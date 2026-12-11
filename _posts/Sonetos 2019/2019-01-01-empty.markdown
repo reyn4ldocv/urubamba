@@ -1,6 +1,0 @@
----
-layout: poema
-title:  "Soneto"
-date:   2019-07-09 16:59:43 +0000
-category: Sonetos-2019
----
