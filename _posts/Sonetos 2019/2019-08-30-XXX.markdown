@@ -1,0 +1,23 @@
+---
+layout: poema
+title:  "Soneto XXX"
+date:   2019-08-30 16:59:43 +0000
+category: Sonetos-2019
+---
+    ¡Quiero verte sin saber la razón!
+    ¿Quizás sea que el día está gris
+    y su matiz me recuerda a ti?
+    ¡Pero no! Afuera transcurre el sol.
+
+    ¡Quiero verte sin saber el porqué!
+    ¿Quizás sea la noche, reflejo negro,
+    del mar azabache de tus cabellos?
+    ¡No lo sé, mas te pienso por doquier!
+
+    ¡Que quiero y no verte es una agonía!
+    Que te quiero para calmar mis días.
+    Y si no puedo hacer de tus alegrías,
+    al menos déjame tus melancolías.
+
+    Y si no quedo claro: "Quiero verte,
+    y con algo de suerte... conocerte..."
