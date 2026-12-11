@@ -4,8 +4,6 @@
 
 layout: home
 ---
-<h1 class="w3-center">Érase una vez en Urubambar</h1>
-
 
 {% comment %} 1. Collect all unique directory paths from posts {% endcomment %}
 {% assign all_dirs = site.posts | map: "path" %}
@@ -38,7 +36,7 @@ layout: home
     {% for post in site.posts %}
       {% if post.path contains folder and count < 100 %}
         <li>  <a href="{{site.baseurl}}{{post.url}}"> 
-        {{ post.data}}{{post.title }}
+        {{ post.title }}{{ post.date | date: "%Y-%m-%d" }}
         </a></li>
         {% assign count = count | plus: 1 %}
       {% endif %}
