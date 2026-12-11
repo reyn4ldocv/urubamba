@@ -8,7 +8,7 @@ layout: home
 
 {% comment %} 1. Collect all unique directory paths from posts {% endcomment %}
 {% assign all_dirs = site.posts | map: "path" %}
-{% assign post_folders = "" | split: "," %}
+{% assign post_folders = "" | reverse |split: "," %}
 
 {% for path in all_dirs %}
   {% if path contains "/" %}
