@@ -8,7 +8,7 @@ layout: home
 
 {% comment %} 1. Collect all unique directory paths from posts {% endcomment %}
 {% assign all_dirs = site.posts reversed | map: "path" %}
-{% assign post_folders = "" | split: "," %}
+{% assign post_folders = "" reversed| split: "," %}
 
 {% for path in all_dirs %}
   {% if path contains "/" %}
@@ -23,7 +23,7 @@ layout: home
 {% endfor %}
  <div class="w3-row w3-grayscale">
 {% comment %} 2. Iterate through each folder and show 3 items {% endcomment %}
-{% for folder in post_folders %}
+{% for folder in post_folders  %}
 <div class="w3-col l4 s6">
         <div class="w3-container w3-whitesmoke">
         <a href="{{ site.baseurl }}/category/{{folder | slugify}}">
