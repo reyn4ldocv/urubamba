@@ -35,7 +35,9 @@ layout: home
     {% assign count = 0 %}
     {% for post in site.posts %}
       {% if post.path contains folder and count < 100 %}
-        <li>  <a href="{{site.baseurl}}{{post.url}}"> {{ post.data}} {{post.title }}</a></li>
+        <li>  <a href="{{site.baseurl}}{{post.url}}"> 
+        {{page.title}} ({{ page.date | date: "%B %d, %Y" }})
+        </a></li>
         {% assign count = count | plus: 1 %}
       {% endif %}
     {% endfor %}
